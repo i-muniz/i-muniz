@@ -2,7 +2,9 @@
   <rect x="1" y="1" width="178" height="38" rx="4" fill="#FD8540" fill-opacity="0.18" stroke="#FD8540" stroke-width="1.5"/>
   <g fill="none" stroke="#FD8540" stroke-width="1.4">
     <circle cx="22" cy="20" r="8"/>
-    <ellipse cx="22" cy="20" rx="3.3" ry="8"/>
+    <ellipse cx="22" cy="20" rx="3.3" ry="8">
+      <animate attributeName="rx" values="0;5.66;8;5.66;0;5.66;8;5.66;0" keyTimes="0;0.125;0.25;0.375;0.5;0.625;0.75;0.875;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
     <line x1="14" y1="20" x2="30" y2="20"/>
     <line x1="15.8" y1="15" x2="28.2" y2="15"/>
     <line x1="15.8" y1="25" x2="28.2" y2="25"/>
