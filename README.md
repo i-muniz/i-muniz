@@ -1,17 +1,19 @@
-## Making life easier through code
+### I just really love crafting software, and my goal is to make a living for me and my family out of it, and to solve my own problems and the problems of others through code.
 
-I like building things that make someone's day a little easier.
-
-I work mainly with **TypeScript** (React, Next.js, NestJS), and **Dart** (Flutter).
+##### I work mainly with **TypeScript** and **Dart** (React, Solid.js, Next.js, SolidStart, NestJS, Flutter).
 
 <p align="center">
-  <a href="https://isaacmuniz.pro"><img src="assets/portfolio-button.svg" alt="Blog & Portfolio" height="40" /></a>
+  <a href="https://imuniz.dev"><img src="assets/portfolio-button.svg" height="50" /></a>
   &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="40" /></a>
+  <a href="https://www.imminence.agency"><img src="assets/imminence-button.svg" height="50" /></a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="30" /></a>
   &nbsp;&nbsp;
-  <a href="https://techhub.social/@imuniz" rel="me"><img src="assets/mastodon-button.svg" alt="Mastodon" height="40" /></a>
+  <a href="https://techhub.social/@imuniz" rel="me"><img src="assets/mastodon-button.svg" alt="Mastodon" height="30" /></a>
   &nbsp;&nbsp;
-  <!-- <a href="https://instagram.com/..."><img src="assets/instagram-button.svg" alt="Instagram" height="40" /></a> -->
+  <!-- <a href="https://instagram.com/..."><img src="assets/instagram-button.svg" alt="Instagram" height="30" /></a> -->
 </p>
 
 <p align="center" style="margin-bottom: 4px;">
