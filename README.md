@@ -1,19 +1,17 @@
-### I just really love crafting software, and my goal is to make a living for me and my family out of it, and to solve my own problems and the problems of others through code.
+### I craft software to solve my own problems and the ones people bring to me.
 
 ##### I work mainly with **TypeScript** and **Dart** (React, Solid.js, Next.js, SolidStart, NestJS, Flutter).
 
 <p align="center">
-  <a href="https://imuniz.dev"><img src="assets/portfolio-button.svg" height="50" /></a>
-  &nbsp;&nbsp;
+  <a href="https://imuniz.dev"><img src="assets/portfolio-button.svg" height="50" /></a>&#8202;
   <a href="https://www.imminence.agency"><img src="assets/imminence-button.svg" height="50" /></a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="30" /></a>
-  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="30" /></a>&#8202;
   <a href="https://techhub.social/@imuniz" rel="me"><img src="assets/mastodon-button.svg" alt="Mastodon" height="30" /></a>
-  &nbsp;&nbsp;
-  <!-- <a href="https://instagram.com/..."><img src="assets/instagram-button.svg" alt="Instagram" height="30" /></a> -->
+  <!--
+  <a href="https://instagram.com/..."><img src="assets/instagram-button.svg" alt="Instagram" height="30" /></a> -->
 </p>
 
 <p align="center" style="margin-bottom: 4px;">
