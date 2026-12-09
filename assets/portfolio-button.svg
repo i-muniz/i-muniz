@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="244" height="50" viewBox="0 0 244 50">
-  <rect x="1" y="1" width="242" height="48" rx="5" fill="#A8E05A" fill-opacity="0.18" stroke="#A8E05A" stroke-width="1.5"/>
-  <rect x="14" y="13" width="24" height="24" rx="4.3" fill="#A8E05A"/>
-  <path transform="translate(21.85 33.3) scale(0.22471)" d="M5.10-6.80Q5.10-9.30 5.65-12.05Q6.20-14.80 6.70-17.20L11.60-39.70L3.50-40.20L4.50-45.20L25.10-51.20L29.30-50L21.90-16.20Q21.50-14.40 21.25-12.95Q21-11.50 21-10.50Q21-9.30 21.55-8.65Q22.10-8 23.10-8Q24.50-8 25.95-9.45Q27.40-10.90 29.70-14.20L33.50-11.80Q31.30-8 28.55-5Q25.80-2 22.35-0.25Q18.90 1.50 14.60 1.50Q9.80 1.50 7.45-0.75Q5.10-3 5.10-6.80M24-59.20Q20.80-59.20 18.55-61.20Q16.30-63.20 16.30-66.50Q16.30-70.10 18.95-72.75Q21.60-75.40 25.40-75.40Q28.80-75.40 30.90-73.35Q33-71.30 33-68.20Q33-64.50 30.45-61.85Q27.90-59.20 24-59.20" fill="#0B0F0A"/>
-  <text x="48" y="22.6" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#A8E05A" textLength="134" lengthAdjust="spacing">My Blog &amp; Portfolio</text>
-  <text x="48" y="35.6" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#A8E05A" fill-opacity="0.8" textLength="158" lengthAdjust="spacing">Articles, projects and my CV</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="36" viewBox="0 0 118 36">
+  <rect x="0.75" y="0.75" width="116.5" height="34.5" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(10, 7) scale(0.22)">
+    <path d="M41 12H59V30H41Z" fill="#a8e05a"/>
+    <path d="M40 38H59V75H71V79L61 89H29V75H41V52H30V48Z" fill="#ececec"/>
+  </g>
+  <text x="34" y="18.5" dominant-baseline="central" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#ececec">imuniz.dev</text>
 </svg>

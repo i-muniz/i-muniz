@@ -1,20 +1,13 @@
-### I craft software to solve my own problems and the ones people bring to me.
-
-##### I work mainly with **TypeScript** and **Dart** (React, Solid.js, Next.js, SolidStart, NestJS, Flutter).
-
 <p align="center">
-  <a href="https://imuniz.dev"><img src="assets/portfolio-button.svg" height="50" /></a>&#8202;
-  <a href="https://www.imminence.agency"><img src="assets/imminence-button.svg" height="50" /></a>
+  I craft software to solve real problems, mainly with <strong>TypeScript</strong> and <strong>Dart</strong>.<br />
+  I'm always studying and sharing what I learn on Instagram and LinkedIn. Follow me there, visit my site to get to know me better, and check out my agency's site to see our work.<br />
+  I'm always open to new opportunities, so feel free to reach out anytime.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="30" /></a>&#8202;
-  <a href="https://techhub.social/@imuniz" rel="me"><img src="assets/mastodon-button.svg" alt="Mastodon" height="30" /></a>
-  <!--
-  <a href="https://instagram.com/..."><img src="assets/instagram-button.svg" alt="Instagram" height="30" /></a> -->
-</p>
-
-<p align="center" style="margin-bottom: 4px;">
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20" />
-  <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" height="20" />
+  <a href="https://imuniz.dev"><img src="assets/portfolio-button.svg" alt="imuniz.dev" height="36" /></a>&nbsp;
+  <a href="https://www.imminence.agency"><img src="assets/imminence-button.svg" alt="Imminence" height="36" /></a>&nbsp;
+  <a href="https://linkedin.com/in/isaac-muniz"><img src="assets/linkedin-button.svg" alt="LinkedIn" height="36" /></a>&nbsp;
+  <a href="https://instagram.com/imunizdev"><img src="assets/instagram-button.svg" alt="Instagram" height="36" /></a>&nbsp;
+  <a href="mailto:isaac@imuniz.dev"><img src="assets/email-button.svg" alt="isaac@imuniz.dev" height="36" /></a>
 </p>
