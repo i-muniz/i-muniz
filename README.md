@@ -1,6 +1,12 @@
-<p align="center">
-  I craft software to solve real problems, mainly with <strong>TypeScript</strong> and <strong>Dart</strong>.<br />
-  I'm always studying and sharing what I learn on Instagram and LinkedIn. Follow me there, visit my site to get to know me better, and check out my agency's site to see our work.<br />
+<p>
+  I craft software to solve real problems, mainly with <strong>TypeScript</strong> and <strong>Dart</strong>.
+</p>
+
+<p>
+  I'm always studying and sharing what I learn on Instagram and LinkedIn. Follow me there, visit my site to get to know me better, and check out my agency's site to see our work.
+</p>
+
+<p>
   I'm always open to new opportunities, so feel free to reach out anytime.
 </p>
 
